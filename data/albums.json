@@ -1,11 +1,68 @@
 {
-  "source": "https://www.npr.org/2026/11/27/nx-s1-6054010/new-music-friday-the-best-albums-out-nov-27",
-  "scrapedAt": "2026-11-28T02:22:49.907Z",
-  "date": "2026-11-27",
-  "title": "New Music Friday: The best albums out Nov. 27",
+  "source": "https://www.npr.org/2026/12/04/nx-s1-6062906/new-music-friday-the-best-albums-out-dec-4",
+  "scrapedAt": "2026-12-05T02:09:15.377Z",
+  "date": "2026-12-04",
+  "title": "New Music Friday: The best albums out Dec. 4",
   "starting5": [],
-  "lightningRound": [],
+  "lightningRound": [
+    {
+      "artist": "Fabian Almazan",
+      "album": "A World of Wounds",
+      "label": "Biophilia Records"
+    },
+    {
+      "artist": "Don Toliver",
+      "album": "Nitrous",
+      "label": "Atlantic"
+    },
+    {
+      "artist": "Cleo Reed",
+      "album": "Is This How Empires Die?",
+      "label": "Reeding LLC"
+    },
+    {
+      "artist": "Ninos Du Brasil",
+      "album": "Ordem Micelial",
+      "label": "La Tempesta"
+    },
+    {
+      "artist": "Star Moles",
+      "album": "Highway to Hell (Reissue)",
+      "label": "Dead Oceans"
+    }
+  ],
   "dorasCorner": [],
   "longList": {},
-  "allAlbums": []
+  "allAlbums": [
+    {
+      "artist": "Fabian Almazan",
+      "album": "A World of Wounds",
+      "label": "Biophilia Records",
+      "section": "lightningRound"
+    },
+    {
+      "artist": "Don Toliver",
+      "album": "Nitrous",
+      "label": "Atlantic",
+      "section": "lightningRound"
+    },
+    {
+      "artist": "Cleo Reed",
+      "album": "Is This How Empires Die?",
+      "label": "Reeding LLC",
+      "section": "lightningRound"
+    },
+    {
+      "artist": "Ninos Du Brasil",
+      "album": "Ordem Micelial",
+      "label": "La Tempesta",
+      "section": "lightningRound"
+    },
+    {
+      "artist": "Star Moles",
+      "album": "Highway to Hell (Reissue)",
+      "label": "Dead Oceans",
+      "section": "lightningRound"
+    }
+  ]
 }

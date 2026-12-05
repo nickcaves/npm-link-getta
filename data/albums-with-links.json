@@ -1,8 +1,166 @@
 {
-  "source": "https://www.npr.org/2026/11/27/nx-s1-6054010/new-music-friday-the-best-albums-out-nov-27",
-  "scrapedAt": "2026-11-28T02:22:49.907Z",
-  "date": "2026-11-27",
-  "title": "New Music Friday: The best albums out Nov. 27",
-  "total": 0,
-  "albums": []
+  "source": "https://www.npr.org/2026/12/04/nx-s1-6062906/new-music-friday-the-best-albums-out-dec-4",
+  "scrapedAt": "2026-12-05T02:09:15.377Z",
+  "date": "2026-12-04",
+  "title": "New Music Friday: The best albums out Dec. 4",
+  "total": 5,
+  "albums": [
+    {
+      "artist": "Fabian Almazan",
+      "album": "A World of Wounds",
+      "label": "Biophilia Records",
+      "section": "lightningRound",
+      "spotify": {
+        "id": "7e4sPvi95TfJ9fYQ7QxF5u",
+        "name": "A World of Wounds",
+        "url": "https://open.spotify.com/album/7e4sPvi95TfJ9fYQ7QxF5u",
+        "release_date": "2026-12-04",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b27384008f9625bd218f303237f6",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e0284008f9625bd218f303237f6",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d0000485184008f9625bd218f303237f6",
+            "width": 64
+          }
+        ],
+        "artists": [
+          {
+            "id": "6OGzV9b7toHClqGP0O9bHr",
+            "name": "Fabian Almazan"
+          }
+        ]
+      },
+      "songlink": null,
+      "spotifySearchUrl": "https://open.spotify.com/search/Fabian%20Almazan%20A%20World%20of%20Wounds"
+    },
+    {
+      "artist": "Don Toliver",
+      "album": "Nitrous",
+      "label": "Atlantic",
+      "section": "lightningRound",
+      "spotify": {
+        "id": "7x7rZk8fM299wJZSD7yy3n",
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n",
+        "release_date": "2026-12-04",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26",
+            "width": 64
+          }
+        ],
+        "artists": [
+          {
+            "id": "4Gso3d4CscCijv0lmajZWs",
+            "name": "Don Toliver"
+          }
+        ]
+      },
+      "songlink": null,
+      "spotifySearchUrl": "https://open.spotify.com/search/Don%20Toliver%20Nitrous"
+    },
+    {
+      "artist": "Cleo Reed",
+      "album": "Is This How Empires Die?",
+      "label": "Reeding LLC",
+      "section": "lightningRound",
+      "spotify": {
+        "id": "0VumGhTIEIjxE3vXpwspOw",
+        "name": "Is This How Empires Die?",
+        "url": "https://open.spotify.com/album/0VumGhTIEIjxE3vXpwspOw",
+        "release_date": "2026-12-04",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273eff32fc44181d57806f8dc2d",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02eff32fc44181d57806f8dc2d",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851eff32fc44181d57806f8dc2d",
+            "width": 64
+          }
+        ],
+        "artists": [
+          {
+            "id": "1gLcT6lcN6AHTRdpRSXAyi",
+            "name": "Cleo Reed"
+          }
+        ]
+      },
+      "songlink": null,
+      "spotifySearchUrl": "https://open.spotify.com/search/Cleo%20Reed%20Is%20This%20How%20Empires%20Die%3F"
+    },
+    {
+      "artist": "Ninos Du Brasil",
+      "album": "Ordem Micelial",
+      "label": "La Tempesta",
+      "section": "lightningRound",
+      "spotify": {
+        "id": "25GEExl4xWZBmg14JCgLh1",
+        "name": "Ordem Micelial",
+        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1",
+        "release_date": "2026-12-04",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273f58d0c3336dd1291e6b8feb9",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02f58d0c3336dd1291e6b8feb9",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851f58d0c3336dd1291e6b8feb9",
+            "width": 64
+          }
+        ],
+        "artists": [
+          {
+            "id": "2ALx5yXpSTe5aPEF2vLeGa",
+            "name": "Ninos Du Brasil"
+          }
+        ]
+      },
+      "songlink": null,
+      "spotifySearchUrl": "https://open.spotify.com/search/Ninos%20Du%20Brasil%20Ordem%20Micelial"
+    },
+    {
+      "artist": "Star Moles",
+      "album": "Highway to Hell (Reissue)",
+      "label": "Dead Oceans",
+      "section": "lightningRound",
+      "spotify": null,
+      "songlink": null,
+      "spotifySearchUrl": "https://open.spotify.com/search/Star%20Moles%20Highway%20to%20Hell%20(Reissue)"
+    }
+  ]
 }
